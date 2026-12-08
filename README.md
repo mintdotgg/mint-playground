@@ -689,6 +689,10 @@ pnpm --dir experiences/vanguard-protocol dev
 
 Build every Experience with `pnpm build`.
 
+## Build & Inspect 3D Assets with Mint
+
+Create custom PBR GLB assets in the [Mint Online 3D Modeler](https://mint.gg/online-3d-modeler), automate asset pipelines with the [Text to 3D API](https://mint.gg/text-to-3d-api) and [Image to 3D API](https://mint.gg/image-to-3d-api), inspect meshes in the [Online 3D Viewer](https://mint.gg/3d-viewer) or [GLB Viewer](https://mint.gg/glb-viewer), or download ready-to-use assets from [Free 3D Models for Three.js](https://mint.gg/free-3d-models/for/three-js).
+
 ## License
 
 The source code is available under the [MIT License](./LICENSE). Mint-generated
