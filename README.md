@@ -11,7 +11,7 @@ pipeline and
 - [Three.js examples with source code](https://play.mint.gg/threejs-examples) groups live demos and their source files by topic, including GLB loading, physics, instancing, and Gaussian splats. The same collection is available as a [JSON catalog](https://play.mint.gg/threejs-examples/catalog.json).
 - [Periodic Table 3D source ZIP](https://play.mint.gg/experience-assets/periodic-table/periodic-table-source.zip) is a standalone example of drawing and picking 118 tiles with one InstancedMesh.
 - The [Three.js GLB test pack](https://mint.gg/examples/threejs-assets/threejs-glb-test-files.zip) includes nine GLBs and checksums for testing loaders, animation, Draco, Meshopt, and KTX2.
-- [Free CC0 3D models](https://mint.gg/free-3d-models?ref=github-playground) lists about 8,500 GLB models with previews, triangle counts and direct downloads, and a [JSON catalog](https://raw.githubusercontent.com/mintdotgg/free-3d-models/main/catalog.json) for loading them in your own scene.
+- [Free CC0 3D models](https://mint.gg/free-3d-models?ref=github-playground) lists 8,900+ public-domain 3D models downloadable in `GLB`, `FBX`, `OBJ`, `STL`, and `USDZ` with previews, triangle counts, and a [JSON catalog](https://raw.githubusercontent.com/mintdotgg/free-3d-models/main/catalog.json) for loading them in your own scene.
 
 - [Transparent CC0 3D PNG cutouts](https://mint.gg/free-3d-models/png?ref=github-playground) offers 1,760+ 1200×1200 alpha-channel 3D renders for game UI, HUD icons, and thumbnails, alongside [free browser 3D tools](https://mint.gg/tools?ref=github-playground) (GLB viewer, compressor, polygon reducer, and STL/3MF print makers).
 
@@ -693,7 +693,7 @@ Build every Experience with `pnpm build`.
 
 ## Build & Inspect 3D Assets with Mint
 
-Create custom PBR GLB assets in the [Mint Online 3D Modeler](https://mint.gg/online-3d-modeler), automate asset pipelines with the [Text to 3D API](https://mint.gg/text-to-3d-api) and [Image to 3D API](https://mint.gg/image-to-3d-api), inspect meshes in the [Online 3D Viewer](https://mint.gg/3d-viewer) or [GLB Viewer](https://mint.gg/glb-viewer), or download ready-to-use assets from [Free 3D Models for Three.js](https://mint.gg/free-3d-models/for/three-js).
+Create custom PBR GLB assets in [Mint Chat](https://mint.gg/chat) (first Low-tier GLB free, no account) or the [Mint Online 3D Modeler](https://mint.gg/online-3d-modeler), connect [Mint MCP](https://docs.mint.gg/integrations/mcp) (`https://mcp.mint.gg/mcp` or `/mcp/3d` for Claude, Codex, Cursor, Factory Droid, Perplexity, VS Code, and Gemini/Antigravity), automate pipelines with the [Text to 3D API](https://mint.gg/text-to-3d-api) and [Image to 3D API](https://mint.gg/image-to-3d-api), top up anytime with [no-subscription Credit Packs from $5](https://mint.gg/packs) (never expire), inspect meshes in the [Online 3D Viewer](https://mint.gg/3d-viewer) or [GLB Viewer](https://mint.gg/glb-viewer), or download ready-to-use assets from [Free 3D Models for Three.js](https://mint.gg/free-3d-models/for/three-js).
 
 ## License
 
