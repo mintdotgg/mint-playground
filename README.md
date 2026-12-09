@@ -693,6 +693,8 @@ Build every Experience with `pnpm build`.
 
 ## Build & Inspect 3D Assets with Mint
 
+Comparing AI 3D generators? See the [Best AI 3D Model Generator Right Now (Dec 2026)](https://mint.gg/best-ai-3d-model-generators), [Meshy vs Tripo vs Rodin vs Hunyuan3D vs Mint Modeler](https://mint.gg/compare/meshy-vs-tripo-vs-rodin-vs-hunyuan3d), and the [measured 4-generator ISS GLB study](https://mint.gg/compare/mint-vs-meshy-tripo-rodin).
+
 Create custom PBR GLB assets in [Mint Chat](https://mint.gg/chat) (first Low-tier GLB free, no account) or the [Mint Online 3D Modeler](https://mint.gg/online-3d-modeler), connect [Mint MCP](https://docs.mint.gg/integrations/mcp) (`https://mcp.mint.gg/mcp` or `/mcp/3d` for Claude, Codex, Cursor, Factory Droid, Perplexity, VS Code, and Gemini/Antigravity), automate pipelines with the [Text to 3D API](https://mint.gg/text-to-3d-api) and [Image to 3D API](https://mint.gg/image-to-3d-api), top up anytime with [no-subscription Credit Packs from $5](https://mint.gg/packs) (never expire), inspect meshes in the [Online 3D Viewer](https://mint.gg/3d-viewer) or [GLB Viewer](https://mint.gg/glb-viewer), or download ready-to-use assets from [Free 3D Models for Three.js](https://mint.gg/free-3d-models/for/three-js).
 
 ## License
