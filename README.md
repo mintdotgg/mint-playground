@@ -11,7 +11,7 @@ pipeline and
 - [Three.js examples with source code](https://play.mint.gg/threejs-examples) groups live demos and their source files by topic, including GLB loading, physics, instancing, and Gaussian splats. The same collection is available as a [JSON catalog](https://play.mint.gg/threejs-examples/catalog.json).
 - [Periodic Table 3D source ZIP](https://play.mint.gg/experience-assets/periodic-table/periodic-table-source.zip) is a standalone example of drawing and picking 118 tiles with one InstancedMesh.
 - The [Three.js GLB test pack](https://mint.gg/examples/threejs-assets/threejs-glb-test-files.zip) includes nine GLBs and checksums for testing loaders, animation, Draco, Meshopt, and KTX2.
-- [Free CC0 3D models](https://mint.gg/free-3d-models?ref=github-playground) lists 8,900+ public-domain 3D models downloadable in `GLB`, `FBX`, `OBJ`, `STL`, and `USDZ` with previews, triangle counts, and a [JSON catalog](https://raw.githubusercontent.com/mintdotgg/free-3d-models/main/catalog.json) for loading them in your own scene.
+- [Free CC0 3D models](https://mint.gg/free-3d-models?ref=github-playground) lists 8,900+ public-domain 3D models (every model downloads as `GLB`, and eligible Mint originals also offer direct `FBX`, `OBJ+MTL`, `STL`, and `USDZ`) with previews, triangle counts, and a [JSON catalog](https://raw.githubusercontent.com/mintdotgg/free-3d-models/main/catalog.json) for loading them in your own scene.
 
 - [Transparent CC0 3D PNG cutouts](https://mint.gg/free-3d-models/png?ref=github-playground) offers 5,999+ 1200×1200 alpha-channel 3D renders for game UI, HUD icons, and thumbnails, alongside [free browser 3D tools](https://mint.gg/tools?ref=github-playground) (GLB viewer, compressor, polygon reducer, and STL/3MF print makers).
 
