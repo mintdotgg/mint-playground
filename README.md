@@ -695,7 +695,7 @@ Build every Experience with `pnpm build`.
 
 Comparing AI 3D generators? See the [Best AI 3D Model Generator Right Now (Dec 2026)](https://mint.gg/best-ai-3d-model-generators), [Meshy vs Tripo vs Rodin vs Hunyuan3D vs Mint Modeler](https://mint.gg/compare/meshy-vs-tripo-vs-rodin-vs-hunyuan3d), and the [measured 4-generator ISS GLB study](https://mint.gg/compare/mint-vs-meshy-tripo-rodin).
 
-Create custom PBR GLB assets with [Image to 3D](https://mint.gg/free-image-to-3d), [Text to 3D](https://mint.gg/free-text-to-3d), or Mint’s [AI 3D Model Generator](https://mint.gg/ai-3d-model-generator) (Mint account + paid Credits; Low builds use up to 2,000 Credits; [Credit Packs from $5](https://mint.gg/packs) never expire), connect the [3D MCP server](https://mint.gg/3d-mcp-server) (`https://mcp.mint.gg/mcp` — [setup docs](https://docs.mint.gg/integrations/mcp)), or automate pipelines with the [3D model API](https://mint.gg/3d-model-api) ([Text to 3D API](https://mint.gg/text-to-3d-api) and [Image to 3D API](https://mint.gg/image-to-3d-api)).
+Create custom PBR GLB assets with [Image to 3D](https://mint.gg/image-to-3d), [Text to 3D](https://mint.gg/text-to-3d), or Mint’s [AI 3D Model Generator](https://mint.gg/ai-3d-model-generator) (Mint account + paid Credits; Low builds use up to 2,000 Credits; [Credit Packs from $5](https://mint.gg/packs) never expire), connect the [3D MCP server](https://mint.gg/3d-mcp-server) (`https://mcp.mint.gg/mcp` — [setup docs](https://docs.mint.gg/integrations/mcp)), or automate pipelines with the [3D model API](https://mint.gg/3d-model-api) ([Text to 3D API](https://mint.gg/text-to-3d-api) and [Image to 3D API](https://mint.gg/image-to-3d-api)).
 
 For free local tools and assets (no upload, no account):
 
