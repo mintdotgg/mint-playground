@@ -17,6 +17,21 @@ pipeline and
 
 - [Transparent CC0 3D PNG cutouts](https://mint.gg/free-3d-models/png?ref=github-playground) offers 6,647 live transparent-background 1200×1200 PNG cutouts (from the 9,251-model catalog) for game UI, HUD icons, and thumbnails, alongside [free browser 3D tools](https://mint.gg/tools?ref=github-playground) (GLB viewer, compressor, polygon reducer, and STL/3MF print makers).
 
+## Search free CC0 3D models from your AI assistant
+
+[Connect Mint’s free 3D library](https://mcp.mint.gg/?utm_source=github.com&utm_medium=readme&utm_campaign=mint_playground#free-library) in Claude, Cursor, VS Code, Codex, or Claude Code to search a subset of 700+ human-made and scanned CC0 GLBs with no Mint account or Credits.
+
+```sh
+claude mcp add --transport http --scope user mint-library https://mcp.mint.gg/mcp/library
+codex mcp add mint-library --url https://mcp.mint.gg/mcp/library
+```
+
+Once connected, try:
+
+> Find three low-poly pine trees with at most 1,000 triangles in Mint's free library. Preview the lightest one and give me its GLB download link.
+
+For direct MCP clients, use Streamable HTTP (`POST`) at `https://mcp.mint.gg/mcp/library`. Call `search_free_3d_models` with `{"query":"pine tree","max_triangles":1000,"limit":3}`, then pass a returned `slug` to `show_free_3d_model` for a preview and `glbUrl` (`related` results are alternatives). Custom AI 3D generation uses `https://mcp.mint.gg/mcp` with Mint sign-in and paid Credits.
+
 ## Experiences
 
 <table>
