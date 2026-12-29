@@ -30,7 +30,7 @@ Once connected, try:
 
 > Find three low-poly pine trees with at most 1,000 triangles in Mint's free library. Preview the lightest one and give me its GLB download link.
 
-For direct MCP clients, use Streamable HTTP (`POST`) at `https://mcp.mint.gg/mcp/library`. Call `search_free_3d_models` with `{"query":"pine tree","max_triangles":1000,"limit":3}`, then pass a returned `slug` to `show_free_3d_model` for a preview and `glbUrl` (`related` results are alternatives). Custom AI 3D generation uses `https://mcp.mint.gg/mcp` with Mint sign-in and paid Credits.
+For direct MCP clients, use Streamable HTTP (`POST`) at `https://mcp.mint.gg/mcp/library`. Call `search_free_3d_models` with `{"query":"pine tree","max_triangles":1000,"limit":3}`, then pass a returned `slug` to `show_free_3d_model` for a preview and `glbUrl` (`related` results are alternatives). Or [add Mint Free 3D Models to Claude in 1 click](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Mint+Free+3D+Models&connectorUrl=https%3A%2F%2Fmcp.mint.gg%2Fmcp%2Flibrary) (no account). On `https://mcp.mint.gg/mcp`, `search_free_3d_models`, `show_free_3d_model`, and `make_simple_3d_model` (parametric GLB/STL parts) cost 0 Credits; custom AI 3D generation requires Mint sign-in and paid Credits.
 
 ## Experiences
 
